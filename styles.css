@@ -1,0 +1,23 @@
+:root {
+  --crema: #fdf6ec;
+  --texto: #2b2b2b;
+  --rojo: #b3262e;
+  --verde: #1f5f3f;
+  --dorado: #e8b23a;
+}
+
+body {
+  background: var(--crema);
+  color: var(--texto);
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  color: var(--rojo);
+}
+
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}

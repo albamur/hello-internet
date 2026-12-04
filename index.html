@@ -4,13 +4,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello internet</title>
+    <title>Mercadillo de Navidad de Villanieve</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <h1>Hola, soy Alba 👋</h1>
-    <p>Esto es una prueba de despliegue en internet!.</p>
-    <p>Este parrafo es para comprobar que se actualiza correctamente</p>
+
+    <header class="cabecera">
+        <nav class="contenedor nav">
+            <a href="#" class="logo">🎄 Villanieve</a>
+            <ul class="menu">
+                <li><a href="#programa">Programa</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="contenedor">
+                <h1>Mercadillo de Navidad de Villanieve</h1>
+                <p>Del 12 al 23 de diciembre · Plaza Mayor</p>
+                <a href="#programa" class="boton">Ver el programa</a>
+            </div>
+        </section>
+
+        <section id="programa" class="seccion contenedor">
+            <h2>Programa</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <span class="icono">🍪</span>
+                    <h3>Taller de galletas</h3>
+                    <p>Decora tus propias galletas de jengibre. Todos los sábados por la mañana.</p>
+                </article>
+                <article class="tarjeta">
+                    <span class="icono">🎶</span>
+                    <h3>Coro de villancicos</h3>
+                    <p>El coro del pueblo canta en la plaza cada tarde a las 19:00.</p>
+                </article>
+                <article class="tarjeta">
+                    <span class="icono">🎁</span>
+                    <h3>Puestos artesanos</h3>
+                    <p>Más de 30 puestos con adornos, dulces y regalos hechos a mano.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="horario" class="seccion seccion-alterna">
+            <div class="contenedor">
+                <h2>Horario</h2>
+                <ul class="horario">
+                    <li><strong>Lunes a viernes:</strong> 17:00 – 21:00</li>
+                    <li><strong>Sábados y domingos:</strong> 11:00 – 21:30</li>
+                    <li><strong>23 de diciembre:</strong> cierre especial con fuegos artificiales ✨</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion contenedor">
+            <h2>Contacto</h2>
+            <p>¿Quieres montar un puesto? Escríbenos a <a
+                    href="mailto:hola@villanieve.example">hola@villanieve.example</a></p>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>© 2026 Mercadillo de Villanieve · Hecho con ❤️ y mucho turrón</p>
+    </footer>
+
 </body>
 
 </html>

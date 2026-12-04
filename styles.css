@@ -21,3 +21,10 @@ h1 {
   margin: 0 auto;
   padding: 0 1.25rem;
 }
+
+.tarjeta {
+  background: white;
+  border: 3px solid var(--verde);
+  padding: 1.5rem;
+  margin: 1.5rem;
+}

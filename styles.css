@@ -6,6 +6,7 @@
 
 :root {
   --crema: #fdf6ec;
+  --crema-oscuro: #f3e6d3;
   --texto: #2b2b2b;
   --rojo: #b3262e;
   --verde: #1f5f3f;
@@ -99,4 +100,26 @@ body {
 
 .boton:hover {
   transform: scale(1.05);
+}
+
+.seccion {
+  padding: 4rem 1.25rem;
+}
+
+.seccion h2 {
+  color: var(--rojo);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.seccion-alterna {
+  background: var(--crema-oscuro);
+}
+
+.pie {
+  background: var(--verde);
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
 }

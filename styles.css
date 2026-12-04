@@ -147,3 +147,17 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
+.horario {
+  list-style: none;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.horario li {
+  padding: 1rem 0;
+  border-bottom: 2px dashed var(--verde);
+}
+
+.horario li:last-child {
+  border-bottom: none;
+}

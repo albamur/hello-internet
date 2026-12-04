@@ -66,3 +66,37 @@ body {
   font-size: 1.3rem;
   text-decoration: none;
 }
+
+.hero {
+  background: linear-gradient(135deg, var(--rojo), #7a1a20);
+  color: white;
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-wrap: balance;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+
+.boton {
+  background: var(--dorado);
+  color: var(--texto);
+  padding: 0.8rem 1.8rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.boton:hover {
+  transform: scale(1.05);
+}

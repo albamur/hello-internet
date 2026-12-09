@@ -162,6 +162,37 @@ body {
   border-bottom: none;
 }
 
+.cuenta-atras {
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  margin: 2rem auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.unidad {
+  background-color: white;
+  color: var(--verde);
+  padding: 1rem;
+  border: 4px dotted var(--dorado);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  min-width: 90px;
+}
+
+.numero {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.etiqueta {
+  font-size: 0.8rem;
+}
+
 @media (max-width: 600px) {
   .hero h1 {
     font-size: 1.8rem;

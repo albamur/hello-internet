@@ -205,4 +205,17 @@ body {
   .seccion {
     padding: 2rem 1.25rem;
   }
+
+  .unidad {
+    padding: 0.5rem;
+    min-width: 50px;
+  }
+
+  .numero {
+    font-size: 1.5rem;
+  }
+
+  .etiqueta {
+    font-size: 0.7rem;
+  }
 }

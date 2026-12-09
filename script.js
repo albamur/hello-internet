@@ -1,6 +1,5 @@
 const cuentaAtras = document.querySelector("#cuenta-atras");
-//const apertura = new Date("2026-12-12T11:00:00");
-const apertura = new Date("2026-12-01T11:00:00");
+const apertura = new Date("2026-12-12T11:00:00");
 
 const SEGUNDO = 1000;
 const MINUTO = SEGUNDO * 60;
@@ -21,7 +20,7 @@ function actualizarCuentaAtras() {
     const minutos = Math.floor((diferencia % HORA) / MINUTO);
     const segundos = Math.floor((diferencia % MINUTO) / SEGUNDO);
 
-    cuentaAtras.textContent = "Faltan " + dias + " días, " + horas + " horas, " + minutos + " minutos y " + segundos + " segundos";
+      cuentaAtras.textContent = `Faltan ${dias} días, ${horas} horas, ${minutos} minutos y ${segundos} segundos`;
 }
 
 actualizarCuentaAtras();

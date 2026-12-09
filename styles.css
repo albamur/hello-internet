@@ -161,3 +161,17 @@ body {
 .horario li:last-child {
   border-bottom: none;
 }
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+
+  .seccion {
+    padding: 2rem 1.25rem;
+  }
+}
